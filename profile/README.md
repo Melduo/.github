@@ -8,7 +8,7 @@
   wiring, and shipping your code to your own cloud account — and stay on
   call to help you monitor and fix what comes up after, in plain language.
   Built for experts who want their infrastructure work done faster, and for
-  builders without that background who need it done at all.
+  builders without that background who need it done all.
 </p>
 
 <p align="center">
