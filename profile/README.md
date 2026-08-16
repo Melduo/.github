@@ -1,6 +1,5 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Melduo/assets/main/cli/repl.png" alt="Melduo CLI" width="600" />
-</div>
+
+![Melduo](https://raw.githubusercontent.com/Melduo/assets/main/cli/logo-ansi.png)
 
 <h3 align="center">Ship to the cloud in minutes, not hours.</h3>
 
